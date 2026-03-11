@@ -24,14 +24,13 @@ I work at the intersection of research and engineering: turning ideas into usabl
 
 - GitHub: [github.com/bbsngg](https://github.com/bbsngg)
 - X / Twitter: [@bbsngg1002](https://twitter.com/bbsngg1002)
-- TopCoder: [528400](https://www.topcoder.com/members/528400)
 - Email: [bbsngg@outlook.com](mailto:bbsngg@outlook.com)
 
 ## GitHub Snapshot
 
 <p>
   <img
-    src="https://github-readme-stats.vercel.app/api?username=bbsngg&show_icons=true&hide_border=true&title_color=111111&text_color=444444&icon_color=0f766e&bg_color=00000000"
+    src="https://github-readme-stats.vercel.app/api?username=bbsngg&show_icons=true&hide=stars&hide_border=true&title_color=111111&text_color=444444&icon_color=0f766e&bg_color=00000000"
     alt="GitHub stats for bbsngg"
     height="165"
   />
